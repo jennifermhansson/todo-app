@@ -1,0 +1,56 @@
+body {
+  background-color: rgb(228, 232, 235);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container {
+  background-color: #f8f6f6;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 4px 10px rgb(161, 160, 160);
+}
+
+h1 {
+  text-align: center;
+  color: rgb(22, 22, 41);
+  margin-bottom: 30px;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 5px;  
+}
+
+#taskInput {
+  flex: 3;
+}
+
+#taskInput:placeholder-shown {
+   font-style: italic;
+}
+
+#addButton {
+  flex: 1;
+  background-color: rgb(47, 177, 27);
+  font-weight: 600;
+  color: #fafafa;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#addButton:hover {
+  background-color: rgb(40, 137, 21);
+}
+
+#taskList {
+  list-style-type: none;
+}

@@ -1,11 +1,12 @@
 body {
-  background-color: rgb(228, 232, 235);
+  background-color: rgb(205, 214, 221);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;;
   min-height: 100vh;
   margin: 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  
 }
 
 .container {
@@ -18,23 +19,27 @@ body {
 
 h1 {
   text-align: center;
-  color: rgb(22, 22, 41);
+  font-family: "Monofett", monospace, Verdana, Geneva, Tahoma, sans-serif;
+  color: rgb(54, 60, 64);
   margin-bottom: 30px;
+  font-size: 53px;
 }
 
 .input-section {
   display: flex;
   justify-content: center;
   gap: 15px;
-  padding: 5px;  
+  padding: 5px;
 }
 
 #taskInput {
   flex: 3;
+  font-family: monospace;
 }
 
 #taskInput:placeholder-shown {
-   font-style: italic;
+  font-style: italic;
+  font-family: monospace;
 }
 
 #addButton {
@@ -42,7 +47,7 @@ h1 {
   background-color: rgb(47, 177, 27);
   font-weight: 600;
   color: #fafafa;
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-family: monospace;
   border: none;
   border-radius: 5px;
   cursor: pointer;
@@ -51,6 +56,58 @@ h1 {
   background-color: rgb(40, 137, 21);
 }
 
+#addButton:active {
+  box-shadow: 0 3px 3px rgb(122, 122, 122);
+}
+
 #taskList {
   list-style-type: none;
+  padding: 0;
+  margin: 0;
+  width: 100%; 
+
+}
+#taskList li {
+  width: 100%; 
+  display: flex;
+  justify-content: center;
+  font-family: monospace;
+  font-size: 15px;
+
+
+}
+
+.todoContainer {
+  background-color: rgb(222, 227, 231);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 60%;
+  border-radius: 5px;
+  margin: 5px 0;
+  border: 1px solid rgb(204, 213, 220);
+  box-shadow: 0 4px 3px rgb(218, 218, 218);
+}
+.todoContainer p {
+  flex: 1;              /* fyll allt till vänster */
+  text-align: center;   /* centrera texten */
+
+}
+.buttonsRight {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.deleteButton {
+  height: 19px;
+  width: 20px;
+  background-color: rgba(232, 29, 29, 1);
+  color: #fff;
+  font-size: 8px;
+  font-weight: 800;
+  font-family: Tahoma;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
 }

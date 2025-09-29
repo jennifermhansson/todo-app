@@ -47,46 +47,22 @@ const addTask = () => {
   buttonsRight.appendChild(checkBox)
   buttonsRight.appendChild(deleteButton)
 
-  // 5. lägg till todo i listan
+ //  6. skapar en class för todoContainer, buttonsRight och deleteButton som vi kan styla i css
+
+  todoContainer.classList.add("todoContainer");
+  buttonsRight.classList.add("buttonsRight");
+  deleteButton.classList.add("deleteButton");
+
+
+  // 7. lägg till todo i listan
 
   todoContainer.appendChild(name);
   todoContainer.appendChild(buttonsRight);
   listItem.appendChild(todoContainer);
   taskList.appendChild(listItem);
 
-    //  6. rensar input fält
+    //  8. rensar input fält
   textInput.value = "";
-
-
-  //  8. stylar todoContainer, buttonsRight och deleteButton
-  todoContainer.style = `
-    background-color: #ebe7e7ff;
-    display: flex;
-    justify-content: space-between; 
-    align-items: center; 
-    width: 100%;
-    border-radius: 5px;
-    `;
-
-    buttonsRight.style = `
-    display: flex;
-    gap: 10px;
-    align-items: center;
-    `;
-  
-  deleteButton.style = `
-    height: 19px; 
-    width: 20px; 
-    background-color: 
-    rgba(232, 29, 29, 1); 
-    color: #fff; 
-    font-size: 8px; 
-    font-weight: 800; 
-    font-family: Tahoma; 
-    border-radius: 6px; 
-    cursor: pointer;
-    border: none;
-    `;
 
 //   9. stryker över todo och ändrar färg när ikryssad
 
